@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Django
+db.sqlite3
+*.log
+
+# Virtual environment
+venv/
+
+# Node / front-end
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Static build outputs (keep 'static/' app assets)
+staticfiles/
+
+# IDE
+.vscode/
+.idea/
